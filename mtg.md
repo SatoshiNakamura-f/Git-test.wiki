@@ -1,1 +1,1 @@
-![alt](.github/workflows/業務フロー.drawio.xml)
+![業務フロー図](.github/workflows/業務フロー-ページ1.drawio.png)
