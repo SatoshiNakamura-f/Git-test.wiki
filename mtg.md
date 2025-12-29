@@ -1,1 +1,1 @@
-.draw.io(https://drive.google.com/file/d/1hGhsSpI29rK9-HN-nMWQC45J0GwbYs-k/view?usp=sharing)
+![alt](.github/workflows/業務フロー.drawio.xml)
