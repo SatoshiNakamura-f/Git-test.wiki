@@ -1,1 +1,1 @@
-![業務フロー図](.github/workflows/業務フロー-ページ1.drawio.png)
+![業務フロー図](workflows/業務フロー-ページ1.drawio.png)
